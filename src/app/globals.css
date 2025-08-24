@@ -1,0 +1,8 @@
+/* Import Bebas Neue from Google Fonts for brand logo */
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Smooch+Sans:wght@700&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+@import "tailwindcss";
